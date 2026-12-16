@@ -1,0 +1,19 @@
+k-NN (k=5) test acc: 0.911
+MLP (16,8) test acc: 0.956
+Accuracy: 0.956
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  2 13]]
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.88      1.00      0.94        15
+   virginica       1.00      0.87      0.93        15
+
+    accuracy                           0.96        45
+   macro avg       0.96      0.96      0.96        45
+weighted avg       0.96      0.96      0.96        45
+
+Cay quyet dinh  0.960 +/- 0.025
+k-NN            0.960 +/- 0.025
+MLP             0.967 +/- 0.030
